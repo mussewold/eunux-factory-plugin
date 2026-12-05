@@ -38,7 +38,7 @@ Update board.json (`stage`, `round`, `reviews`) at every arrow. Stages: intent, 
 0. **intent** — YOU ask the human 1-4 short questions (AskUserQuestion) to make sure you got the intent: scope, behaviour, edge cases, what "done" looks like. Skip only if unambiguous — say so. Append answers to `feature.md` under `## Intent` (note any conflict between answers). → `spec`.
 1. **spec** — `factory:spec-writer`: "Job folder <abs path>." Writes `spec.md`. Relay its risks to the human.
 2. **build** — round = 1. `factory:builder`, name `builder-<id>`: "Job folder <abs path>. Round 1." Writes `build.md`.
-3. **review** — mkdir `round-<n>/`. Spawn `factory:security-reviewer` and `factory:code-reviewer` IN PARALLEL (one message), each given job folder + round folder. Set reviews to `"pending"`; fill each verdict (first line of its file: `PASS`/`CHANGES`) as it lands.
+3. **review** — mkdir `round-<n>/`. Spawn `factory:security-reviewer` and `factory:code-reviewer` IN PARALLEL (one message), each given job folder + round folder. Set reviews to `"pending"`; fill each verdict (first line of its file: `PASS`/`FAIL`) as it lands.
    **WAIT FOR ALL**: the round is done only when both `round-<n>/review-security.md` and `round-<n>/review-code.md` exist. Never resume the builder mid-round.
 4. **claims** — Both PASS → `done`, stop. Else `factory:claims-reviewer`: job + round folder. Writes `round-<n>/review_claims.md`.
    - `NOT VALID` → reviews ignored; `done`, add `"claims":"NOT VALID"`.

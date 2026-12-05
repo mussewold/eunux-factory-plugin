@@ -1,9 +1,9 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "factory",
+  "name": "Eunux factory",
   "description": "Software factory loop for Claude Code.",
   "owner": { "name": "mussewold" },
   "plugins": [
-    { "name": "factory", "description": "Software factory loop + dashboard", "source": "./", "category": "productivity" }
+    { "name": "Eunux factory", "description": "Software factory loop + dashboard", "source": "./", "category": "productivity" }
   ]
 }

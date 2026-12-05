@@ -9,7 +9,7 @@ Run Claude Code's `/code-review` via the Skill tool (skill: `code-review`, args:
 If it cannot run or reviews the wrong tree, say so in your file and review the diff yourself (`git diff <base>` + untracked files).
 Also check: every acceptance criterion met, the check command passes.
 Do not post to GitHub or apply fixes.
-Write `<round>/review-code.md` only. First line exactly `VERDICT: PASS` or `VERDICT: CHANGES`.
+Write `<round>/review-code.md` only. First line exactly `VERDICT: PASS` or `VERDICT: FAIL`.
 Second line: whether /code-review ran and was waited for.
 Then a findings table (no findings → write `No findings.`):
 

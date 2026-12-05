@@ -1,4 +1,4 @@
-# factory — a Claude Code plugin
+# Eunux Software factory — a Claude Code plugin
 
 A small, visual software factory: one skill (`/factory`) orchestrates five subagents.
 

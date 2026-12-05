@@ -1,5 +1,5 @@
 {
-  "name": "factory",
+  "name": "Eunux factory",
   "version": "0.1.0",
   "description": "Software factory: intent → spec → build → parallel security/code review → claim check → human gate, with a live dashboard.",
   "author": { "name": "mussewold" }
